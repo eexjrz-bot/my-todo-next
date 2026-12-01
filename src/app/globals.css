@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+/* 文字が読みやすいよう、明るい背景＋濃い文字色で統一する */
+body {
+  background: var(--color-slate-50);
+  color: var(--color-slate-900);
+  font-family:
+    "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", Meiryo, system-ui,
+    sans-serif;
+  line-height: 1.7;
+}
